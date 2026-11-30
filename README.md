@@ -129,17 +129,9 @@ Sort ordena o próprio vetor e utiliza apenas algumas variáveis
 temporárias, portanto seu espaço auxiliar é O(1). O vetor de entrada
 ocupa O(n) espaço, mas não é memória auxiliar criada pelo algoritmo.
 
-## 9. Trabalho em grupo
+## 9. Autor
 
-Na versão final integrada, todos os algoritmos devem: 1. implementar a
-interface comum `SortingAlgorithm`; 2. receber cópias equivalentes das
-mesmas entradas; 3. seguir o mesmo protocolo de cinco execuções,
-descartando a primeira; 4. registrar comparações, trocas/movimentos e
-tempo; 5. validar o resultado ordenado.
-
-## 10. Autor
-
--   Aluno(a): **\[preencher nome\]**
+-   Aluno(a): Renan Gonçalves Teixeira
 -   Curso: Sistemas de Informação
 -   Instituição: Unisales
 -   Disciplina: Projeto e Análise de Algoritmos
