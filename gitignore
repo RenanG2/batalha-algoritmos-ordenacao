@@ -1,0 +1,10 @@
+# Java compilado
+out/
+*.class
+
+# VS Code (opcional: mantenha configurações compartilhadas se o grupo desejar)
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
