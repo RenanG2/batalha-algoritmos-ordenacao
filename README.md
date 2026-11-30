@@ -6,10 +6,7 @@ algoritmo **Selection Sort**, a geração de entradas, a execução dos
 experimentos e a exportação dos resultados para CSV.
 
 > **Escopo:** este repositório documenta a parte individual referente ao
-> Selection Sort. Para a entrega final em grupo, os códigos dos demais
-> integrantes (Bubble, Insertion, Merge e Quick Sort, conforme a divisão
-> do grupo) devem ser integrados e comparados usando as mesmas entradas
-> e o mesmo protocolo experimental.
+> Selection Sort. 
 
 ## 1. Objetivo
 
